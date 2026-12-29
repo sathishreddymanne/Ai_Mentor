@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-29 10:44:10",
+  "base_model": "Qwen/Qwen3-0.6B",
+  "adapter_path": "/content/drive/MyDrive/AI_Mentor_LoRA/final_adapter",
+  "checks": {
+    "adapter_config.json": true,
+    "adapter_model.safetensors": true,
+    "tokenizer.json": true,
+    "tokenizer_config.json": true,
+    "adapter_load": true,
+    "inference": true
+  }
+}
