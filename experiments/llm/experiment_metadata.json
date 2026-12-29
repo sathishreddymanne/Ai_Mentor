@@ -1,0 +1,49 @@
+{
+  "model": "Qwen/Qwen3-0.6B",
+  "method": "LoRA fine-tuning",
+  "dataset": {
+    "training_examples": 48,
+    "validation_examples": 6,
+    "testing_examples": 6,
+    "total_examples": 60,
+    "original_train_records_available": false,
+    "original_validation_records_available": false,
+    "test_examples_recovered_from_notebook": true
+  },
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "training": {
+    "epochs": 5,
+    "global_steps": 30,
+    "learning_rate": 0.0001,
+    "trainable_parameters": 5046272,
+    "total_parameters": 601096192,
+    "trainable_percentage": 0.8395
+  },
+  "evaluation": {
+    "examples": 6,
+    "base_pass": 1,
+    "lora_pass": 4,
+    "base_pass_percentage": 16.67,
+    "lora_pass_percentage": 66.67
+  },
+  "limitations": [
+    "Only six held-out examples were evaluated.",
+    "Original training and validation records were not recovered.",
+    "Structural validation does not establish factual correctness.",
+    "Quiz answers require human review.",
+    "Performance measurements are specific to the Colab runtime."
+  ]
+}
